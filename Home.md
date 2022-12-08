@@ -1,1 +1,1 @@
-Welcome to the DulceTradicion wiki!
+Bienvenido a la Dulce Tradición wiki!
