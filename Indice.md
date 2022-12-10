@@ -18,3 +18,4 @@
 ## ilustración 18 Representacion a través de diagrama de reuisitos no funcionales (RNF)	
 ## ilustración 19 Diagrama de usuarios	
 ## ilustración 20 resultados	
+
